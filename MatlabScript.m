@@ -7,7 +7,7 @@ clear; clc; close all;
 %% 1. Synthesized Mechanism Parameters (mm, rpm)
 h    = 15.0;       % Stock thickness [mm]
 r1   = 15.0;       % Slider eccentricity (+X) [mm]
-r2   = 149.5;      % Crank length [mm]
+r2   = 150;      % Crank length [mm]
 r3   = 900.0;      % Connecting-rod length [mm]
 L_BC = 150.0;      % Wrist pin B to punch tip C [mm]
 y_f  = -1145.0;    % Stock bottom Y-coordinate below O [mm]
@@ -15,7 +15,7 @@ y_s  = y_f + h;    % Stock top Y-coordinate below O (-1130 mm)
 n    = 100.0;      % Crank speed [rpm] (CCW)
 
 w2    = 2*pi*n/60; % Constant crank angular velocity [rad/s] (CCW)
-t_end = 5.0;       % Total simulation duration [s]
+t_end = 5;       % Total simulation duration [s]
 
 %% 2. Analytical Loop-Closure Solution (0 to 5 s)
 N      = 501;                    % 1 ms time step
